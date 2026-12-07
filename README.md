@@ -95,3 +95,7 @@ A partir da raiz do projeto:
 4. **Comparação de Código Lado a Lado (1 a 2 min):**
    - Abrir `TelaAluno.java` e `TelaProfessor.java` lado a lado.
    - Apontar que a estrutura é rigorosamente a mesma (JTable, DefaultTableModel, ListSelectionListener, botões Adicionar/Alterar/Excluir, persistência). O que muda de uma para outra são os campos de entrada, o tipo dos dados e o tratamento de exceção numérica.
+
+## Licença e finalidade acadêmica
+
+Este projeto foi desenvolvido para fins acadêmicos como parte da atividade N2 da Universidade de Rio Verde (UniRV).
